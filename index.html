@@ -4,15 +4,18 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Pavan P | Data Analyst Portfolio</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <title>Pavan P | Certified Data Analyst &amp; Front-End Developer</title>
+  <meta content="Portfolio of Pavan P — Certified Data Analytics professional and Front-End Developer skilled in Python, SQL Server, Power BI, Excel, HTML, CSS, JavaScript, PHP, and MySQL." name="description">
+  <meta content="Pavan P, Data Analyst, Power BI, SQL Server, Python, Excel, Front-End Developer, Portfolio, Chidambaram" name="keywords">
 
-  <link rel="icon" href="img/p3.png" type="image/x-icon">
+  <!-- Favicons -->
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -23,62 +26,74 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: MyResume
-  * Template URL: https://bootstrapmade.com/free-html-bootstrap-template-my-resume/
-  * Updated: Jun 29 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
 </head>
 
 <body class="index-page">
 
+  <button type="button" class="header-toggle d-xl-none" aria-label="Toggle navigation menu" aria-expanded="false">
+    <i class="bi bi-list"></i>
+  </button>
+
   <header id="header" class="header d-flex flex-column justify-content-center">
 
-    <i class="header-toggle d-xl-none bi bi-list"></i>
-
-    <nav id="navmenu" class="navmenu">
+    <nav id="navmenu" class="navmenu" aria-label="Primary Navigation">
       <ul>
-      <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i><span>Home</span></a></li>
-      <li><a href="#about"><i class="bi bi-person navicon"></i><span>About</span></a></li>
-      <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i><span>Resume</span></a></li>
-      <li><a href="#AcademicProjects"><i class="bi bi-images navicon"></i><span>Academic Projects</span></a></li>
-      <li><a href="#services"><i class="bi bi-briefcase navicon"></i><span>Services</span></a></li>
-      <li><a href="#contact"><i class="bi bi-envelope navicon"></i><span>Contact</span></a></li>
+        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i><span>Home</span></a></li>
+        <li><a href="#about"><i class="bi bi-person navicon"></i><span>About</span></a></li>
+        <li><a href="#skills"><i class="bi bi-bar-chart-line navicon"></i><span>Skills</span></a></li>
+        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i><span>Resume</span></a></li>
+        <li><a href="#AcademicProjects"><i class="bi bi-grid navicon"></i><span>Projects</span></a></li>
+        <li><a href="#services"><i class="bi bi-briefcase navicon"></i><span>Services</span></a></li>
+        <li><a href="#contact"><i class="bi bi-envelope navicon"></i><span>Contact</span></a></li>
       </ul>
     </nav>
 
   </header>
 
   <!-- Scroll Progress -->
-  <div class="scroll-progress"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
 
   <main class="main">
 
     <!-- Hero Section -->
     <section id="hero" class="hero section light-background">
 
-       <img src="img/retouch_2026060323413696.jpg" alt="">
-      <canvas id="particle-canvas"></canvas>
+      <img src="img/retouch_2026060323413696.jpg" alt="Portrait of Pavan P" class="hero-bg-img">
+      <canvas id="particle-canvas" aria-hidden="true"></canvas>
 
-      <div class="container" data-aos="zoom-out">
-        <div class="row justify-content-center">
-          <div class="col-lg-9">
-            <h2>Pavan P</h2>
-            <p class="hero-subtitle"><span class="greeting"></span></p>
-            <p>I'm <span class="typed" data-typed-items="Data Analyst, Front-End Developer, Power BI Analyst">Data Analyst</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
-            <div class="social-links">
-              <a href="https://www.instagram.com/j_p__pavan/"><i class="bi bi-instagram"></i></a>
-              <a href="https://www.linkedin.com/in/pavan-p-49509325a"><i class="bi bi-linkedin"></i></a>
-              <a href="https://github.com/PavanPandiyan"><i class="bi bi-github"></i></a>
+      <div class="container">
+        <div class="row justify-content-start">
+          <div class="col-lg-8 col-xl-7">
+
+            <h1 class="hero-name hero-stagger" style="--stagger: 0;">Pavan P</h1>
+
+            <p class="hero-subtitle hero-stagger" style="--stagger: 1;">
+              <span class="greeting">Hello</span> &mdash; turning raw data into insights &amp; responsive digital experiences.
+            </p>
+
+            <p class="hero-typed-line hero-stagger" style="--stagger: 2;">
+              I'm a <span class="typed" data-typed-items="Certified Data Analyst,SQL Server &amp; Power BI Specialist,Python Data Analyst,Front-End Developer">Certified Data Analyst</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span>
+            </p>
+
+            <div class="social-links hero-stagger" style="--stagger: 3;">
+              <a href="https://www.linkedin.com/in/pavan-p-05a657276" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="https://github.com/PavanPandiyan" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+              <a href="https://www.instagram.com/j_p__pavan/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="mailto:pavanpandiyan2002@gmail.com" aria-label="Email Pavan"><i class="bi bi-envelope"></i></a>
             </div>
+
           </div>
         </div>
       </div>
 
+      <a href="#about" class="hero-scroll-cue" aria-label="Scroll to About section">
+        <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+        <span class="scroll-cue-label">Scroll</span>
+      </a>
+
     </section><!-- /Hero Section -->
+
+    <div class="section-divider"></div>
 
     <!-- About Section -->
     <section id="about" class="about section">
@@ -86,41 +101,81 @@
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2 data-num="01">About</h2>
-        <p>I am Pavan P, a Data Analyst and Front-End Developer with a strong academic background in Computer Science. I work with Python, Power BI, HTML, CSS, JavaScript, PHP, and MySQL to analyze data, prepare clear reports, and create responsive web solutions. I am seeking a role where I can apply both analytical and development skills to build impactful digital solutions and support data-driven decision-making.</p>
+        <p>Highly motivated certified Data Analytics professional with a solid academic background in Computer Science. Proficient in HTML, CSS, JavaScript, PHP, Python, SQL Server, and Power BI &mdash; combining development and analytical skills to build impactful digital solutions and support data-driven decision-making.</p>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-        <div class="row gy-4 justify-content-center">
-          <div class="col-lg-4">
-            <img src="img/file_000000006ec4720982db31fe493a6f51.png" class="img-fluid" alt="">
-          </div>
-          <div class="col-lg-8 content">
-            <h2>Data Analyst & Front-End Developer.</h2>
-            <p class="fst-italic py-3">
-              I focus first on data analytics using Python and Power BI, while also applying front-end development skills to build practical and responsive web applications.
-            </p>
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>12 Dec</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <a href="https://pavanpandiyan.netlify.app/">pavanpandiyan.netlify.app</a></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+91-8098202041</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Chidambaram, India</span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span class="live-age">23</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>Master</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>pavanpandiyan2002@gmail.com</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Freelance:</strong> <span>Available</span></li>
-                </ul>
+        <div class="row gy-4 justify-content-center align-items-stretch">
+          <div class="col-lg-4 about-photo-wrap">
+            <div class="about-photo-frame">
+              <img src="img/file_000000006ec4720982db31fe493a6f51.png" class="img-fluid" alt="Pavan P profile portrait">
+              <div class="photo-corner-badge">
+                <span class="live-beacon live-beacon-sm" aria-hidden="true"></span>
+                <span>M.Sc. Computer Science</span>
               </div>
             </div>
-            <p class="py-3">
-              I take pride in solving problems through both data and development. My goal is to turn information into useful insights and build simple, effective digital solutions that add real value.
-            </p>
+          </div>
+          <div class="col-lg-8">
+            <div class="content spotlight-card h-100">
+              <h2>Certified Data Analyst &amp; Front-End Developer.</h2>
+              <p class="fst-italic py-2 about-lead">
+                Bridging clean data analytics in Python, SQL Server, Excel, and Power BI with responsive, user-centered web engineering.
+              </p>
+              <div class="row mt-2">
+                <div class="col-md-6">
+                  <ul>
+                    <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>12 Dec</span></li>
+                    <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <a href="https://pavanpandiyan.netlify.app/" target="_blank" rel="noopener noreferrer">pavanpandiyan.netlify.app</a></li>
+                    <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <a href="tel:+918098202041">+91 8098202041</a></li>
+                    <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Chidambaram, India</span></li>
+                  </ul>
+                </div>
+                <div class="col-md-6">
+                  <ul>
+                    <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span class="live-age">23</span></li>
+                    <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>M.Sc. Computer Science</span></li>
+                    <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <a href="mailto:pavanpandiyan2002@gmail.com">pavanpandiyan2002@gmail.com</a></li>
+                    <li><i class="bi bi-chevron-right"></i> <strong>Status:</strong> <span class="status-badge"><span class="live-beacon live-beacon-sm" aria-hidden="true"></span> Open to Opportunities</span></li>
+                  </ul>
+                </div>
+              </div>
+              <p class="pt-3 mb-0 about-closing">
+                Certified in Advanced Data Analytics (Accord Info Matrix, 2026) with practical internship experience in front-end development. My focus is transforming complex datasets into actionable insights and delivering clean, responsive web applications that add measurable value.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Animated Snapshot Metrics -->
+        <div class="row gy-3 mt-4 live-metrics-row" data-aos="fade-up" data-aos-delay="150">
+          <div class="col-6 col-lg-3">
+            <div class="metric-card spotlight-card">
+              <div class="metric-icon"><i class="bi bi-mortarboard"></i></div>
+              <div class="metric-value"><span class="counter-num" data-target="2">0</span></div>
+              <div class="metric-label">CS Degrees (M.Sc. &amp; B.Sc.)</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="metric-card spotlight-card">
+              <div class="metric-icon"><i class="bi bi-award"></i></div>
+              <div class="metric-value"><span class="counter-num" data-target="3">0</span></div>
+              <div class="metric-label">Verified Certifications</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="metric-card spotlight-card">
+              <div class="metric-icon"><i class="bi bi-layers"></i></div>
+              <div class="metric-value"><span class="counter-num" data-target="15" data-suffix="+">0</span></div>
+              <div class="metric-label">Analytics &amp; Web Technologies</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="metric-card spotlight-card">
+              <div class="metric-icon"><i class="bi bi-building"></i></div>
+              <div class="metric-value"><span class="counter-num" data-target="1">0</span></div>
+              <div class="metric-label">Front-End Web Internship</div>
+            </div>
           </div>
         </div>
 
@@ -128,117 +183,257 @@
 
     </section><!-- /About Section -->
 
+    <div class="section-divider"></div>
 
     <!-- Skills Section -->
-    <section id="skills" class="skills section">
+    <section id="skills" class="skills section light-background">
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2 data-num="02">Skills</h2>
-        <p>My core focus is data analytics, supported by front-end development. I use Python, Power BI, HTML, CSS, JavaScript, PHP, MySQL, Bootstrap, GitHub, VS Code, Photoshop, and Figma to build practical data and web solutions.</p>
+        <h2 data-num="02">Technical Skills</h2>
+        <p>Structured proficiency across programming languages, data analytics &amp; visualization, databases, UI/UX design tools, and core analytical and engineering competencies.</p>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-        <div class="row skills-content skills-animation">
+        <!-- Interactive Filter Tabs -->
+        <div class="skills-filter-wrap mb-4">
+          <div class="skills-filter-bar" role="tablist" aria-label="Filter skills by category">
+            <button type="button" class="skill-filter-btn active" data-filter="all" role="tab" aria-selected="true">All Competencies</button>
+            <button type="button" class="skill-filter-btn" data-filter="analytics" role="tab" aria-selected="false">Data &amp; Analytics</button>
+            <button type="button" class="skill-filter-btn" data-filter="development" role="tab" aria-selected="false">Web &amp; Code</button>
+            <button type="button" class="skill-filter-btn" data-filter="tools" role="tab" aria-selected="false">Tools &amp; Core</button>
+          </div>
+        </div>
+
+        <!-- 6-Category Resume Competency Matrix -->
+        <div class="row gy-4 skill-matrix-grid mb-5">
+          <div class="col-md-6 col-lg-4 skill-cat-col" data-category="development analytics">
+            <div class="skill-category-card spotlight-card">
+              <div class="skill-cat-header">
+                <span class="skill-cat-icon"><i class="bi bi-code-slash"></i></span>
+                <h3>Programming Languages</h3>
+              </div>
+              <div class="skill-pill-group">
+                <span class="skill-pill">Python</span>
+                <span class="skill-pill">SQL</span>
+                <span class="skill-pill">JavaScript</span>
+                <span class="skill-pill">PHP</span>
+                <span class="skill-pill">HTML</span>
+                <span class="skill-pill">CSS</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-cat-col" data-category="analytics">
+            <div class="skill-category-card spotlight-card">
+              <div class="skill-cat-header">
+                <span class="skill-cat-icon"><i class="bi bi-bar-chart-line"></i></span>
+                <h3>Data Analytics &amp; Visualization</h3>
+              </div>
+              <div class="skill-pill-group">
+                <span class="skill-pill">Power BI</span>
+                <span class="skill-pill">Excel</span>
+                <span class="skill-pill">SQL Server</span>
+                <span class="skill-pill">Data Visualization</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-cat-col" data-category="analytics development">
+            <div class="skill-category-card spotlight-card">
+              <div class="skill-cat-header">
+                <span class="skill-cat-icon"><i class="bi bi-database"></i></span>
+                <h3>Database Management</h3>
+              </div>
+              <div class="skill-pill-group">
+                <span class="skill-pill">MySQL</span>
+                <span class="skill-pill">SQL Server</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-cat-col" data-category="development">
+            <div class="skill-category-card spotlight-card">
+              <div class="skill-cat-header">
+                <span class="skill-cat-icon"><i class="bi bi-layers"></i></span>
+                <h3>Frameworks &amp; Libraries</h3>
+              </div>
+              <div class="skill-pill-group">
+                <span class="skill-pill">Bootstrap</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-cat-col" data-category="tools">
+            <div class="skill-category-card spotlight-card">
+              <div class="skill-cat-header">
+                <span class="skill-cat-icon"><i class="bi bi-tools"></i></span>
+                <h3>Tools &amp; Technologies</h3>
+              </div>
+              <div class="skill-pill-group">
+                <span class="skill-pill">Git</span>
+                <span class="skill-pill">GitHub</span>
+                <span class="skill-pill">VS Code</span>
+                <span class="skill-pill">Figma</span>
+                <span class="skill-pill">Photoshop</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-cat-col" data-category="tools analytics">
+            <div class="skill-category-card spotlight-card">
+              <div class="skill-cat-header">
+                <span class="skill-cat-icon"><i class="bi bi-lightning-charge"></i></span>
+                <h3>Core Competencies</h3>
+              </div>
+              <div class="skill-pill-group">
+                <span class="skill-pill">Data Cleaning</span>
+                <span class="skill-pill">Responsive Web Design</span>
+                <span class="skill-pill">UI/UX Principles</span>
+                <span class="skill-pill">Problem Solving</span>
+                <span class="skill-pill">Team Collaboration</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated Proficiency Bars -->
+        <div class="row skills-content skills-animation gy-3">
 
           <div class="col-lg-6">
+            <h4 class="skills-subhead"><i class="bi bi-graph-up-arrow"></i> Data Analytics &amp; Databases</h4>
 
-            <div class="progress">
-              <span class="skill"><span>Python</span> <i class="val">75%</i></span>
+            <div class="progress spotlight-card">
+              <span class="skill"><span>Power BI &amp; Data Visualization</span> <i class="val" data-target="85">0%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
-            </div><!-- End Skills Item -->
+            </div>
 
-            <div class="progress">
-              <span class="skill"><span>Power BI</span> <i class="val">80%</i></span>
+            <div class="progress spotlight-card">
+              <span class="skill"><span>SQL Server &amp; SQL</span> <i class="val" data-target="80">0%</i></span>
               <div class="progress-bar-wrap">
                 <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
-            </div><!-- End Skills Item -->
+            </div>
 
-            <div class="progress">
-              <span class="skill"><span>MySQL</span> <i class="val">65%</i></span>
+            <div class="progress spotlight-card">
+              <span class="skill"><span>Python (Data Analysis &amp; Cleaning)</span> <i class="val" data-target="80">0%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
-            </div><!-- End Skills Item -->
+            </div>
 
-            <div class="progress">
-              <span class="skill"><span>GitHub</span> <i class="val">65%</i></span>
+            <div class="progress spotlight-card">
+              <span class="skill"><span>Microsoft Excel</span> <i class="val" data-target="80">0%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
-            </div><!-- End Skills Item -->
+            </div>
 
-            <div class="progress">
-              <span class="skill"><span>VS Code</span> <i class="val">70%</i></span>
+            <div class="progress spotlight-card">
+              <span class="skill"><span>MySQL</span> <i class="val" data-target="75">0%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
-            </div><!-- End Skills Item -->
+            </div>
 
           </div>
 
           <div class="col-lg-6">
+            <h4 class="skills-subhead"><i class="bi bi-code-slash"></i> Front-End &amp; Web Engineering</h4>
 
-            <div class="progress">
-              <span class="skill"><span>HTML</span> <i class="val">90%</i></span>
+            <div class="progress spotlight-card">
+              <span class="skill"><span>HTML &amp; CSS (Responsive Design)</span> <i class="val" data-target="90">0%</i></span>
               <div class="progress-bar-wrap">
                 <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
-            </div><!-- End Skills Item -->
+            </div>
 
-            <div class="progress">
-              <span class="skill"><span>CSS</span> <i class="val">90%</i></span>
+            <div class="progress spotlight-card">
+              <span class="skill"><span>Bootstrap</span> <i class="val" data-target="75">0%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
-            </div><!-- End Skills Item -->
+            </div>
 
-            <div class="progress">
-              <span class="skill"><span>JavaScript</span> <i class="val">60%</i></span>
+            <div class="progress spotlight-card">
+              <span class="skill"><span>JavaScript</span> <i class="val" data-target="70">0%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
-            </div><!-- End Skills Item -->
+            </div>
 
-            <div class="progress">
-              <span class="skill"><span>PHP</span> <i class="val">60%</i></span>
+            <div class="progress spotlight-card">
+              <span class="skill"><span>PHP</span> <i class="val" data-target="65">0%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
-            </div><!-- End Skills Item -->
+            </div>
 
-            <div class="progress">
-              <span class="skill"><span>Figma</span> <i class="val">60%</i></span>
+            <div class="progress spotlight-card">
+              <span class="skill"><span>Git, GitHub, Figma &amp; Photoshop</span> <i class="val" data-target="75">0%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
-            </div><!-- End Skills Item -->
-
-            <div class="progress">
-              <span class="skill"><span>Bootstrap</span> <i class="val">60%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-            <div class="progress">
-              <span class="skill"><span>Photoshop</span> <i class="val">55%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
+            </div>
 
           </div>
 
         </div>
 
+        <!-- Continuous Live Competency Ticker -->
+        <div class="skills-marquee-wrap mt-5" aria-label="Technical skills ticker">
+          <div class="skills-marquee-track">
+            <div class="skills-marquee-group">
+              <span>Python</span><span class="marquee-dot">&bull;</span>
+              <span>SQL Server</span><span class="marquee-dot">&bull;</span>
+              <span>Power BI</span><span class="marquee-dot">&bull;</span>
+              <span>Excel</span><span class="marquee-dot">&bull;</span>
+              <span>Data Visualization</span><span class="marquee-dot">&bull;</span>
+              <span>Data Cleaning</span><span class="marquee-dot">&bull;</span>
+              <span>HTML5 &amp; CSS3</span><span class="marquee-dot">&bull;</span>
+              <span>JavaScript</span><span class="marquee-dot">&bull;</span>
+              <span>PHP</span><span class="marquee-dot">&bull;</span>
+              <span>MySQL</span><span class="marquee-dot">&bull;</span>
+              <span>Bootstrap</span><span class="marquee-dot">&bull;</span>
+              <span>Git &amp; GitHub</span><span class="marquee-dot">&bull;</span>
+              <span>VS Code</span><span class="marquee-dot">&bull;</span>
+              <span>Figma</span><span class="marquee-dot">&bull;</span>
+              <span>Photoshop</span><span class="marquee-dot">&bull;</span>
+              <span>UI/UX Principles</span><span class="marquee-dot">&bull;</span>
+              <span>Problem Solving</span><span class="marquee-dot">&bull;</span>
+              <span>Team Collaboration</span><span class="marquee-dot">&bull;</span>
+            </div>
+            <div class="skills-marquee-group" aria-hidden="true">
+              <span>Python</span><span class="marquee-dot">&bull;</span>
+              <span>SQL Server</span><span class="marquee-dot">&bull;</span>
+              <span>Power BI</span><span class="marquee-dot">&bull;</span>
+              <span>Excel</span><span class="marquee-dot">&bull;</span>
+              <span>Data Visualization</span><span class="marquee-dot">&bull;</span>
+              <span>Data Cleaning</span><span class="marquee-dot">&bull;</span>
+              <span>HTML5 &amp; CSS3</span><span class="marquee-dot">&bull;</span>
+              <span>JavaScript</span><span class="marquee-dot">&bull;</span>
+              <span>PHP</span><span class="marquee-dot">&bull;</span>
+              <span>MySQL</span><span class="marquee-dot">&bull;</span>
+              <span>Bootstrap</span><span class="marquee-dot">&bull;</span>
+              <span>Git &amp; GitHub</span><span class="marquee-dot">&bull;</span>
+              <span>VS Code</span><span class="marquee-dot">&bull;</span>
+              <span>Figma</span><span class="marquee-dot">&bull;</span>
+              <span>Photoshop</span><span class="marquee-dot">&bull;</span>
+              <span>UI/UX Principles</span><span class="marquee-dot">&bull;</span>
+              <span>Problem Solving</span><span class="marquee-dot">&bull;</span>
+              <span>Team Collaboration</span><span class="marquee-dot">&bull;</span>
+            </div>
+          </div>
+        </div>
+
       </div>
 
     </section><!-- /Skills Section -->
+
+    <div class="section-divider"></div>
 
     <!-- Resume Section -->
     <section id="resume" class="resume section">
@@ -246,312 +441,482 @@
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2 data-num="03">Resume</h2>
-        <p>Highly motivated Data Analyst and Front-End Developer with a solid academic background in Computer Science. I am proficient in HTML, CSS, JavaScript, PHP, Python, Power BI, and MySQL, and I aim to build impactful digital solutions that support data-driven decision-making.</p>
+        <p>Highly motivated certified Data Analytics professional with a solid academic background in Computer Science. Proficient in HTML, CSS, JavaScript, PHP, Python, SQL Server, and Power BI, seeking to apply both development and analytical skills to build impactful digital solutions.</p>
+        <div class="mt-3">
+          <button type="button" class="btn-print-resume" onclick="window.print()">
+            <i class="bi bi-printer"></i>
+            <span>Print / Save Resume</span>
+          </button>
+        </div>
       </div><!-- End Section Title -->
 
       <div class="container">
 
-        <div class="row">
+        <div class="row gy-4">
 
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Summary</h3>
+          <div class="col-lg-6 resume-timeline-col" data-aos="fade-up" data-aos-delay="100">
+            <h3 class="resume-title">Objective &amp; Summary</h3>
+            <div class="resume-timeline">
+              <div class="timeline-rail" aria-hidden="true"><span class="timeline-rail-fill"></span></div>
+              <div class="resume-item spotlight-card">
+                <h4 class="resume-name">Pavan P</h4>
+                <h5>Chidambaram, India</h5>
+                <p class="resume-summary">
+                  Highly motivated certified Data Analytics professional with a solid academic background in Computer Science. Proficient in HTML, CSS, JavaScript, PHP, Python, SQL Server, and Power BI. Seeking a role where I can apply both development and analytical skills to build impactful digital solutions and support data-driven decision-making.
+                </p>
+                <ul class="resume-quick-meta">
+                  <li>pavanpandiyan2002@gmail.com &bull; +91 8098202041</li>
+                  <li><a href="https://github.com/PavanPandiyan" target="_blank" rel="noopener noreferrer">github.com/PavanPandiyan</a> &bull; <a href="https://www.linkedin.com/in/pavan-p-05a657276" target="_blank" rel="noopener noreferrer">linkedin.com/in/pavan-p-05a657276</a></li>
+                </ul>
+              </div>
+            </div>
 
-            <div class="resume-item pb-0">
-        <h2 class="resume-name">Pavan P</h2>
-<p class="resume-summary">
-  Data Analyst and Front-End Developer with a Computer Science background. Skilled in Python, Power BI, HTML, CSS, JavaScript, PHP, MySQL, Bootstrap, GitHub, VS Code, Photoshop, and Figma.
-</p>
+            <h3 class="resume-title">Educational Qualification</h3>
+            <div class="resume-timeline">
+              <div class="timeline-rail" aria-hidden="true"><span class="timeline-rail-fill"></span></div>
+              <div class="resume-item spotlight-card">
+                <h4>M.Sc. Computer Science</h4>
+                <h5>2023 &ndash; 2025</h5>
+                <p class="institution">Annamalai University, Chidambaram</p>
+                <p>Postgraduate specialization in Computer Science, full-stack web engineering, database systems, and building the Guest House Room Reservation System.</p>
+              </div>
 
-            </div><!-- Edn Resume Item -->
+              <div class="resume-item spotlight-card">
+                <h4>B.Sc. Computer Science</h4>
+                <h5>2020 &ndash; 2023</h5>
+                <p class="institution">St. Joseph's College, Trichy</p>
+                <p>Built foundational knowledge in programming, database management, software engineering, and graphics design.</p>
+              </div>
+            </div>
 
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-               <h4>M.Sc. Computer Science</h4>
-    <h5>2023 - 2025</h5>
-    <p class="institution">Annamalai University, Chidambaram</p>
-    <p>Focused on web development, data structures, and project work including a guest house reservation system.</p>
-            </div><!-- Edn Resume Item -->
-
-            <div class="resume-item">
-               <h4>B.Sc. Computer Science</h4>
-    <h5>2020 - 2023</h5>
-    <p class="institution">St. Joseph's College, Trichy</p>
-    <p>Learned core programming, database systems, and software engineering practices. Participated in academic and design events.</p>
-            </div><!-- Edn Resume Item -->
-
-            <div class="resume-item">
-               <h4>HSC</h4>
-    <h5>2020</h5>
-    <p class="institution">Sri Gurugnanasambandar Hr. Sec. School, Chidambaram</p>
-            </div><!-- Edn Resume Item -->
-
-            <div class="resume-item">
-               <h4>SSLC</h4>
-    <h5>2018</h5>
-    <p class="institution">Nirmala Matric Hr. Sec. School, Chidambaram</p>
-            </div><!-- Edn Resume Item -->
-
+            <h3 class="resume-title">Languages Known</h3>
+            <div class="resume-timeline">
+              <div class="timeline-rail" aria-hidden="true"><span class="timeline-rail-fill"></span></div>
+              <div class="resume-item spotlight-card">
+                <div class="language-list">
+                  <div class="language-item">
+                    <div class="language-head">
+                      <strong>English</strong>
+                      <span>Working Proficiency</span>
+                    </div>
+                    <div class="language-meter"><span class="language-fill" data-level="85"></span></div>
+                  </div>
+                  <div class="language-item mt-3">
+                    <div class="language-head">
+                      <strong>Tamil</strong>
+                      <span>Full Professional Proficiency</span>
+                    </div>
+                    <div class="language-meter"><span class="language-fill" data-level="100"></span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
 
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-  <h3 class="resume-title">Experience & Certifications</h3>
+          <div class="col-lg-6 resume-timeline-col" data-aos="fade-up" data-aos-delay="200">
+            <h3 class="resume-title">Internship</h3>
+            <div class="resume-timeline">
+              <div class="timeline-rail" aria-hidden="true"><span class="timeline-rail-fill"></span></div>
+              <div class="resume-item spotlight-card">
+                <h4>Internship Trainee &ndash; Front-End Web Development</h4>
+                <h5>Dec 2022</h5>
+                <p class="institution">Brown Button Technologies, Chennai</p>
+                <ul>
+                  <li>Collaborated with front-end developers to style pages using HTML and CSS.</li>
+                  <li>Practiced responsive layout implementation for mobile-first design.</li>
+                  <li>Managed code using GitHub and participated in code reviews.</li>
+                  <li>Learned team workflows and assisted in debugging UI issues.</li>
+                </ul>
+                <div class="mt-3">
+                  <button type="button" class="cert-trigger-btn" data-bs-toggle="modal" data-bs-target="#internshipCertificateModal">
+                    <i class="bi bi-file-earmark-check"></i>
+                    <span>View Internship Certificate</span>
+                  </button>
+                </div>
+              </div>
+            </div>
 
-  <div class="resume-item">
-    <h4>Advanced Data Analytics</h4>
-    <h5>Issued 04/04/2026</h5>
-    <p><em>Accord Info Matrix, Chennai | Cert. No: AIM DA 2456</em></p>
-    <ul>
-      <li>Completed advanced training in Data Analytics.</li>
-      <li>Specialized in Python and Power BI.</li>
-      <li>Built a strong foundation in data analysis and reporting.</li>
-    </ul>
-  </div><!-- End Resume Item -->
+            <h3 class="resume-title">Certifications</h3>
+            <div class="resume-timeline">
+              <div class="timeline-rail" aria-hidden="true"><span class="timeline-rail-fill"></span></div>
 
-  <div class="resume-item">
-    <h4>Internship Trainee – Front-End Developer</h4>
-    <h5>Dec 2022</h5>
-    <p><em>Brown Button Technologies, Chennai</em></p>
-    <ul>
-      <li>Collaborated with front-end developers to style pages using HTML and CSS.</li>
-      <li>Practiced responsive layout implementation for mobile-first design.</li>
-      <li>Managed code using GitHub and participated in code reviews.</li>
-      <li>Learned team workflows and assisted in debugging UI issues.</li>
-    </ul>
-  </div><!-- End Resume Item -->
+              <div class="resume-item spotlight-card">
+                <h4>Advanced Data Analytics</h4>
+                <h5>Issued: 04/04/2026</h5>
+                <p class="institution">Accord Info Matrix, Chennai &bull; Cert. No: AIM DA 2456</p>
+                <ul>
+                  <li>Specialized in: <strong>Python</strong>, <strong>SQL Server</strong>, and <strong>Power BI</strong>.</li>
+                  <li>Applied data cleaning, analytical querying, and dashboard reporting workflows.</li>
+                </ul>
+                <div class="mt-3">
+                  <button type="button" class="cert-trigger-btn" data-bs-toggle="modal" data-bs-target="#dataAnalystCertificateModal">
+                    <i class="bi bi-award"></i>
+                    <span>View Certificate</span>
+                  </button>
+                </div>
+              </div>
 
-<div class="resume-item">
-  <h4>Certifications</h4>
-  <h5>2021 - 2026</h5>
-  <p><em>Various Institutions</em></p>
-  <ul>
-    <li>
-      <a href="#" data-bs-toggle="modal" data-bs-target="#dataAnalystCertificateModal">
-        Advanced Data Analytics – Accord Info Matrix, Chennai (Cert. No: AIM DA 2456, Issued: 04/04/2026)
-      </a>
-    </li>
-    <li>
-      <a href="#" data-bs-toggle="modal" data-bs-target="#webDesignCertificateModal">
-        Web Design – Mets Computer Education (Feb 2023 - Apr 2023)
-      </a>
-    </li>
-    <li>
-      <a href="#" data-bs-toggle="modal" data-bs-target="#graphicsDesignCertificateModal">
-        Graphics Design – St. Joseph College (Mar 2021 - Apr 2021)
-      </a>
-    </li>
-  </ul>
-</div><!-- End Resume Item -->
+              <div class="resume-item spotlight-card">
+                <h4>Web Design</h4>
+                <h5>Feb 2023 &ndash; Apr 2023</h5>
+                <p class="institution">Mets Computer Education</p>
+                <p>Completed certified training in web designing principles, layout structuring, and front-end styling.</p>
+                <div class="mt-2">
+                  <button type="button" class="cert-trigger-btn" data-bs-toggle="modal" data-bs-target="#webDesignCertificateModal">
+                    <i class="bi bi-award"></i>
+                    <span>View Certificate</span>
+                  </button>
+                </div>
+              </div>
 
-<div class="resume-item">
-  <h4>Languages Known</h4>
-  <ul>
-    <li>English – Working Proficiency</li>
-    <li>Tamil – Full Professional Proficiency</li>
-  </ul>
-</div><!-- End Resume Item -->
-
-
-</div>
-
+              <div class="resume-item spotlight-card">
+                <h4>Graphics Design</h4>
+                <h5>Mar 2021 &ndash; Apr 2021</h5>
+                <p class="institution">St. Joseph's College, Trichy</p>
+                <p>Completed value-added course in Graphics Design using Adobe Photoshop with merit distinction.</p>
+                <div class="mt-2">
+                  <button type="button" class="cert-trigger-btn" data-bs-toggle="modal" data-bs-target="#graphicsDesignCertificateModal">
+                    <i class="bi bi-award"></i>
+                    <span>View Certificate</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
 
         </div>
 
       </div>
     </section><!-- /Resume Section -->
 
-<section id="AcademicProjects" class="services section">
+    <div class="section-divider"></div>
 
-  <!-- Section Title -->
-  <div class="container section-title" data-aos="fade-up">
-    <h2 data-num="04">Academic Projects</h2>
-    <p>
-      These projects show my practical experience in front-end development, PHP, MySQL, responsive design, and problem-solving. My current focus is expanding this foundation with data analytics skills in Python and Power BI.
-    </p>
-  </div><!-- End Section Title -->
+    <!-- Projects Section -->
+    <section id="AcademicProjects" class="projects section light-background">
 
-  <div class="container">
-    <div class="init-swiper">
-      <div class="swiper-wrapper">
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2 data-num="04">Projects</h2>
+        <p>Practical engineering work demonstrating database-backed web systems, user authentication, responsive layouts, and clean front-end interactivity.</p>
+      </div><!-- End Section Title -->
 
-        <!-- PG Project -->
-        <div class="swiper-slide">
-          <div class="service-item item-cyan position-relative" style="height: 100%;">
-            <div class="icon">
-              <svg width="100" height="100" viewBox="0 0 600 600">
-                <path fill="#f5f5f5" d="..."></path>
-              </svg>
-              <i class="bi bi-building"></i>
-            </div>
-            <a href="https://github.com/PavanPandiyan/AU_Room_Reservation" class="stretched-link" target="_blank">
-              <h3>PG Project – Guest House Room Reservation</h3>
-            </a>
-            <p>
-              A web-based system built with HTML, CSS, PHP, and MySQL to automate room booking and guesthouse management. It includes secure login, real-time room availability, booking forms, admin approval workflow, and responsive design support for mobile users.
-            </p>
+      <div class="container">
+        <div class="row gy-4 align-items-stretch">
+
+          <!-- Featured Project from Resume: Guest House Room Reservation System -->
+          <div class="col-lg-7" data-aos="fade-up" data-aos-delay="100">
+            <article class="project-card project-card-featured spotlight-card h-100">
+              <div class="project-card-top">
+                <div class="project-badge-row">
+                  <span class="project-type-badge"><span class="live-beacon live-beacon-sm" aria-hidden="true"></span> PG Project &bull; Featured</span>
+                  <span class="project-year-tag">M.Sc. Capstone</span>
+                </div>
+                <h3>Guest House Room Reservation System</h3>
+                <p class="project-lead">
+                  Built a web-based system to automate room booking and management for a guesthouse with real-time availability and role-based approval.
+                </p>
+              </div>
+
+              <!-- Live Animated Workflow Pipeline -->
+              <div class="live-workflow-strip" aria-label="Animated system workflow">
+                <div class="workflow-step is-active" data-step="0">
+                  <i class="bi bi-shield-lock"></i>
+                  <span>Secure Login</span>
+                </div>
+                <span class="workflow-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+                <div class="workflow-step" data-step="1">
+                  <i class="bi bi-calendar-check"></i>
+                  <span>Live Availability</span>
+                </div>
+                <span class="workflow-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+                <div class="workflow-step" data-step="2">
+                  <i class="bi bi-ui-checks"></i>
+                  <span>Booking Form</span>
+                </div>
+                <span class="workflow-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+                <div class="workflow-step" data-step="3">
+                  <i class="bi bi-check2-circle"></i>
+                  <span>Admin Approval</span>
+                </div>
+              </div>
+
+              <ul class="project-highlights">
+                <li>Built a web-based system to automate room booking and management for a guesthouse.</li>
+                <li>Integrated secure login, real-time room availability check, booking form, and admin approval workflow.</li>
+                <li>Applied responsive design to support mobile users across devices.</li>
+              </ul>
+
+              <div class="project-card-footer">
+                <div class="project-tech-stack">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>PHP</span>
+                  <span>MySQL</span>
+                </div>
+                <a href="https://github.com/PavanPandiyan/AU_Room_Reservation" class="project-repo-link" target="_blank" rel="noopener noreferrer">
+                  <span>View Code</span>
+                  <i class="bi bi-box-arrow-up-right"></i>
+                </a>
+              </div>
+            </article>
           </div>
-        </div><!-- End PG Project Item -->
 
-        <!-- UG Project -->
-        <div class="swiper-slide">
-          <div class="service-item item-orange position-relative" style="height: 100%;">
-            <div class="icon">
-              <svg width="100" height="100" viewBox="0 0 600 600">
-                <path fill="#f5f5f5" d="..."></path>
-              </svg>
-              <i class="bi bi-list-check"></i>
-            </div>
-            <a href="https://github.com/PavanPandiyan/ToDo-List/tree/main/todo" class="stretched-link" target="_blank">
-              <h3>UG Project – To-Do List App</h3>
-            </a>
-            <p>
-              A clean and interactive task management app built using HTML, CSS, and JavaScript. Supports adding, deleting, and marking tasks complete, with persistent storage using localStorage.
-            </p>
+          <!-- Secondary UG Project -->
+          <div class="col-lg-5" data-aos="fade-up" data-aos-delay="200">
+            <article class="project-card spotlight-card h-100">
+              <div class="project-card-top">
+                <div class="project-badge-row">
+                  <span class="project-type-badge"><span class="live-beacon live-beacon-sm" aria-hidden="true"></span> UG Project</span>
+                  <span class="project-year-tag">B.Sc. Project</span>
+                </div>
+                <h3>Interactive To-Do List App</h3>
+                <p class="project-lead">
+                  A clean, responsive task management web application designed for rapid daily planning with client-side persistence.
+                </p>
+              </div>
+
+              <div class="live-workflow-strip live-workflow-strip-compact" aria-label="Animated app workflow">
+                <div class="workflow-step is-active" data-step="0">
+                  <i class="bi bi-plus-circle"></i>
+                  <span>Add Task</span>
+                </div>
+                <span class="workflow-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+                <div class="workflow-step" data-step="1">
+                  <i class="bi bi-list-check"></i>
+                  <span>Track Status</span>
+                </div>
+                <span class="workflow-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+                <div class="workflow-step" data-step="2">
+                  <i class="bi bi-hdd"></i>
+                  <span>localStorage</span>
+                </div>
+              </div>
+
+              <ul class="project-highlights">
+                <li>Supports adding, filtering, deleting, and marking tasks complete seamlessly.</li>
+                <li>Maintains persistent state across browser sessions using <code>localStorage</code>.</li>
+                <li>Crafted with clean DOM manipulation and mobile-friendly CSS layout.</li>
+              </ul>
+
+              <div class="project-card-footer">
+                <div class="project-tech-stack">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+                <a href="https://github.com/PavanPandiyan/ToDo-List/tree/main/todo" class="project-repo-link" target="_blank" rel="noopener noreferrer">
+                  <span>View Code</span>
+                  <i class="bi bi-box-arrow-up-right"></i>
+                </a>
+              </div>
+            </article>
           </div>
-        </div><!-- End UG Project Item -->
 
+        </div>
       </div>
-      <div class="swiper-pagination"></div>
-      <div class="swiper-button-next"></div>
-      <div class="swiper-button-prev"></div>
-      <div class="swiper-config" style="display:none;">
-        {
-          "slidesPerView": 1,
-          "spaceBetween": 24,
-          "loop": true,
-          "autoplay": { "delay": 4000, "disableOnInteraction": false },
-          "pagination": { "el": ".swiper-pagination", "clickable": true },
-          "navigation": { "nextEl": ".swiper-button-next", "prevEl": ".swiper-button-prev" },
-          "breakpoints": {
-            "768": { "slidesPerView": 2 }
-          }
-        }
+    </section><!-- /Projects Section -->
+
+    <div class="section-divider"></div>
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2 data-num="05">Services</h2>
+        <p>Delivering certified data analytics, SQL database solutions, Power BI dashboards, and responsive front-end interfaces designed for clarity and impact.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="row gy-4">
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item spotlight-card position-relative">
+              <div class="icon">
+                <svg class="blob-svg" width="100" height="100" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M44.7,-76.4C58.8,-69.2,71.8,-59.1,79.6,-45.8C87.4,-32.5,90,-16.3,88.5,-0.9C87,14.5,81.4,29,72.9,41.6C64.4,54.2,53.1,64.9,39.7,72.6C26.3,80.3,10.8,85,-4.4,82.6C-19.6,80.2,-34.5,70.7,-47.5,60.1C-60.5,49.5,-71.6,37.8,-78.3,23.6C-85,9.4,-87.3,-7.3,-83.1,-22.6C-78.9,-37.9,-68.2,-51.8,-54.8,-59.2C-41.4,-66.6,-25.3,-67.5,-10.2,-70.7C4.9,-73.9,30.6,-83.6,44.7,-76.4Z" transform="translate(100 100)" />
+                </svg>
+                <i class="bi bi-bar-chart-line"></i>
+              </div>
+              <h3>Data Analytics</h3>
+              <p>Data cleaning, exploratory analysis, and pattern discovery using Python and Excel to turn raw datasets into decision-ready summaries.</p>
+              <div class="mini-live-bars" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150">
+            <div class="service-item spotlight-card position-relative">
+              <div class="icon">
+                <svg class="blob-svg" width="100" height="100" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M39.9,-68.2C52.4,-61.3,63.7,-51.8,71.5,-39.5C79.3,-27.2,83.6,-12.1,82.4,2.6C81.2,17.3,74.5,31.6,65.2,43.7C55.9,55.8,44,65.7,30.3,72.3C16.6,78.9,1.1,82.2,-14.3,80.6C-29.7,79,-45,72.5,-57.5,61.9C-70,51.3,-79.7,36.6,-83.4,20.5C-87.1,4.4,-84.8,-13.1,-77.1,-27.8C-69.4,-42.5,-56.3,-54.4,-42,-60.7C-27.7,-67,-12.3,-67.7,1.4,-70.1C15.1,-72.5,27.4,-75.1,39.9,-68.2Z" transform="translate(100 100)" />
+                </svg>
+                <i class="bi bi-graph-up-arrow"></i>
+              </div>
+              <h3>Power BI Dashboards</h3>
+              <p>Interactive Power BI dashboards, KPI scorecards, and visual storytelling reports built for clear executive insights.</p>
+              <div class="mini-live-bars mini-live-bars-alt" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item spotlight-card position-relative">
+              <div class="icon">
+                <svg class="blob-svg" width="100" height="100" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M47.3,-78.4C60.9,-71.3,71.3,-58.1,78.6,-43.4C85.9,-28.7,90.1,-12.5,88.6,3.2C87.1,18.9,79.9,34.1,69.8,46.9C59.7,59.7,46.7,70.1,31.9,76.3C17.1,82.5,0.5,84.5,-15.6,81.4C-31.7,78.3,-47.3,70.1,-59.8,58.2C-72.3,46.3,-81.7,30.7,-84.6,13.9C-87.5,-2.9,-83.9,-20.9,-75.2,-35.9C-66.5,-50.9,-52.7,-62.9,-37.6,-69.4C-22.5,-75.9,-6.1,-76.9,9.6,-79.6C25.3,-82.3,33.7,-85.5,47.3,-78.4Z" transform="translate(100 100)" />
+                </svg>
+                <i class="bi bi-database"></i>
+              </div>
+              <h3>SQL &amp; Database Systems</h3>
+              <p>Structured querying, relational schema design, and reporting queries across SQL Server and MySQL for reliable data operations.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="250">
+            <div class="service-item spotlight-card position-relative">
+              <div class="icon">
+                <svg class="blob-svg" width="100" height="100" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M41.7,-71.2C54.6,-64.4,66,-54.1,74.1,-41.3C82.2,-28.5,87,-13.2,85.7,1.5C84.4,16.2,77,30.3,67.5,42.5C58,54.7,46.4,65,32.7,71.8C19,78.6,3.2,81.9,-12.5,80.3C-28.2,78.7,-43.8,72.2,-56.4,61.6C-69,51,-78.6,36.3,-82.4,20.3C-86.2,4.3,-84.2,-13,-76.7,-27.9C-69.2,-42.8,-56.2,-55.3,-41.7,-61.6C-27.2,-67.9,-11.2,-68,2.9,-73C17,-78,28.8,-78,41.7,-71.2Z" transform="translate(100 100)" />
+                </svg>
+                <i class="bi bi-laptop"></i>
+              </div>
+              <h3>Responsive Web Design</h3>
+              <p>Mobile-first layouts engineered with HTML, CSS, and Bootstrap to deliver crisp performance across desktop, tablet, and mobile screens.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item spotlight-card position-relative">
+              <div class="icon">
+                <svg class="blob-svg" width="100" height="100" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M45.2,-75.6C58.4,-68.7,68.8,-56.2,75.8,-42.1C82.8,-28,86.4,-12.3,85.2,3C84,18.3,78,33.2,68.8,45.8C59.6,58.4,47.2,68.7,33.1,74.8C19,80.9,3.2,82.8,-12.3,80.4C-27.8,78,-43,71.3,-55.8,60.7C-68.6,50.1,-79,35.6,-83,19.4C-87,3.2,-84.6,-14.7,-76.9,-29.9C-69.2,-45.1,-56.2,-57.6,-41.6,-64.2C-27,-70.8,-10.8,-71.5,3.5,-77.5C17.8,-83.5,32,-82.5,45.2,-75.6Z" transform="translate(100 100)" />
+                </svg>
+                <i class="bi bi-code-slash"></i>
+              </div>
+              <h3>Front-End &amp; Web Apps</h3>
+              <p>Interactive web interfaces and dynamic database-driven applications built with HTML, CSS, JavaScript, PHP, and Git workflows.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="350">
+            <div class="service-item spotlight-card position-relative">
+              <div class="icon">
+                <svg class="blob-svg" width="100" height="100" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M42.3,-72.9C55.4,-65.6,66.9,-55.1,74.8,-42C82.7,-28.9,87,-13.2,85.9,2.1C84.8,17.4,78.3,32.3,68.9,44.9C59.5,57.5,47.2,67.8,33.2,74.2C19.2,80.6,3.5,83.1,-12.1,81.3C-27.7,79.5,-43.2,73.4,-56.1,63.1C-69,52.8,-79.3,38.3,-83.2,22.2C-87.1,6.1,-84.6,-11.6,-77.2,-26.9C-69.8,-42.2,-57.5,-55.1,-43.3,-62.3C-29.1,-69.5,-13,-71,1.6,-73.7C16.2,-76.4,29.2,-80.2,42.3,-72.9Z" transform="translate(100 100)" />
+                </svg>
+                <i class="bi bi-palette"></i>
+              </div>
+              <h3>UI/UX &amp; Design Tools</h3>
+              <p>Clean wireframes, visual prototypes, and graphics assets crafted with UI/UX principles using Figma and Adobe Photoshop.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section><!-- /Services Section -->
 
-<section id="services" class="services section">
-
-  <!-- Section Title -->
-  <div class="container section-title" data-aos="fade-up">
-    <h2 data-num="05">Services</h2>
-    <p>
-      I provide data analytics and front-end development services, with priority on turning data into useful insights and supporting it with clean, responsive digital interfaces.
-    </p>
-  </div><!-- End Section Title -->
-
-  <div class="container">
-    <div class="row gy-4">
-
-      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-        <div class="service-item item-cyan position-relative">
-          <div class="icon">
-            <!-- Icon + BG Shape -->
-            <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-              <path stroke="none" fill="#f5f5f5" d="..."></path>
-            </svg>
-            <i class="bi bi-bar-chart-line"></i>
-          </div>
-          <h3>Data Analytics</h3>
-          <p>I analyze data using Python to find patterns, summarize information, and support better decision-making.</p>
-        </div>
-      </div><!-- End Service Item -->
-
-      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-        <div class="service-item item-orange position-relative">
-          <div class="icon">
-            <svg width="100" height="100" viewBox="0 0 600 600"><path fill="#f5f5f5" d="..."></path></svg>
-            <i class="bi bi-graph-up-arrow"></i>
-          </div>
-          <h3>Power BI Dashboards</h3>
-          <p>I create clear Power BI dashboards and reports that make data easier to understand and present.</p>
-        </div>
-      </div><!-- End Service Item -->
-
-      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-        <div class="service-item item-teal position-relative">
-          <div class="icon">
-            <svg width="100" height="100" viewBox="0 0 600 600"><path fill="#f5f5f5" d="..."></path></svg>
-            <i class="bi bi-laptop"></i>
-          </div>
-          <h3>Responsive Web Design</h3>
-          <p>I build mobile-first layouts using HTML, CSS, Bootstrap, and Flexbox to ensure websites work well on all devices.</p>
-        </div>
-      </div><!-- End Service Item -->
-
-      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
-        <div class="service-item item-red position-relative">
-          <div class="icon">
-            <svg width="100" height="100" viewBox="0 0 600 600"><path fill="#f5f5f5" d="..."></path></svg>
-            <i class="bi bi-code-slash"></i>
-          </div>
-        <h3>Front-End Development</h3>
-          <p>Using HTML, CSS, JavaScript, and PHP, I turn ideas into functional and interactive websites.</p>
-        </div>
-      </div><!-- End Service Item -->
-
-      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
-        <div class="service-item item-indigo position-relative">
-          <div class="icon">
-            <svg width="100" height="100" viewBox="0 0 600 600"><path fill="#f5f5f5" d="..."></path></svg>
-            <i class="bi bi-palette"></i>
-          </div>
-          <h3>UI/UX & Design Tools</h3>
-          <p>I create clean and simple user-focused designs using Figma and Photoshop.</p>
-        </div>
-      </div><!-- End Service Item -->
-
-    </div>
-  </div>
-</section><!-- /Services Section -->
-
-
-  
+    <div class="section-divider"></div>
 
     <!-- Contact Section -->
-    <section id="contact" class="contact section">
+    <section id="contact" class="contact section light-background">
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2 data-num="06">Contact</h2>
-        <p>
-  I am open to opportunities in data analytics first, and front-end development second. Contact me for data analysis, Power BI reporting, responsive websites, or collaborative project work.
-</p>
-
+        <p>Open to opportunities in Data Analytics and Front-End Development. Reach out for data analysis, Power BI reporting, SQL querying, or responsive web solutions.</p>
       </div><!-- End Section Title -->
 
-      <div class="container" data-aos="fade" data-aos-delay="100">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-        <div class="row gy-4">
+        <div class="row gy-4 align-items-stretch">
 
-          <div class="col-lg-4">
-            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
-              <i class="bi bi-geo-alt flex-shrink-0"></i>
-              <div>
-                <h3>Address</h3>
-                <p>Thiru Nagar, Chidambaram</p>
+          <div class="col-lg-5">
+            <div class="availability-card spotlight-card mb-3">
+              <div class="availability-header">
+                <span class="live-beacon" aria-hidden="true"></span>
+                <span>Currently Available for Full-Time &amp; Project Roles</span>
+              </div>
+              <p class="mb-0">Based in Chidambaram, India &bull; Open to on-site, hybrid, or remote opportunities.</p>
+            </div>
+
+            <div class="info-item spotlight-card d-flex align-items-center justify-content-between">
+              <div class="d-flex align-items-center">
+                <i class="bi bi-geo-alt flex-shrink-0"></i>
+                <div>
+                  <h3>Location</h3>
+                  <p>Chidambaram, Tamil Nadu, India</p>
+                </div>
               </div>
             </div><!-- End Info Item -->
 
-            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
-              <i class="bi bi-telephone flex-shrink-0"></i>
-              <div>
-                <h3>Call Us</h3>
-                <p>+91 8098202041</p>
+            <div class="info-item spotlight-card d-flex align-items-center justify-content-between">
+              <div class="d-flex align-items-center">
+                <i class="bi bi-telephone flex-shrink-0"></i>
+                <div>
+                  <h3>Phone</h3>
+                  <p><a href="tel:+918098202041">+91 8098202041</a></p>
+                </div>
               </div>
+              <button type="button" class="copy-btn" data-copy="+91 8098202041" aria-label="Copy phone number">
+                <i class="bi bi-copy"></i>
+              </button>
             </div><!-- End Info Item -->
 
-            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
-              <i class="bi bi-envelope flex-shrink-0"></i>
-              <div>
-                <h3>Email Us</h3>
-                <p>pavanpandiyan2002@gmail.com</p>
+            <div class="info-item spotlight-card d-flex align-items-center justify-content-between">
+              <div class="d-flex align-items-center">
+                <i class="bi bi-envelope flex-shrink-0"></i>
+                <div>
+                  <h3>Email</h3>
+                  <p><a href="mailto:pavanpandiyan2002@gmail.com">pavanpandiyan2002@gmail.com</a></p>
+                </div>
               </div>
+              <button type="button" class="copy-btn" data-copy="pavanpandiyan2002@gmail.com" aria-label="Copy email address">
+                <i class="bi bi-copy"></i>
+              </button>
             </div><!-- End Info Item -->
 
           </div>
 
-        
+          <div class="col-lg-7">
+            <div class="quick-connect-card spotlight-card h-100">
+              <h3>Send a Quick Message</h3>
+              <p class="quick-connect-sub">Compose your message below to open directly in Gmail, launch your default email app, or copy my email address.</p>
+
+              <form id="quickContactForm" class="quick-contact-form">
+                <div class="row gy-3">
+                  <div class="col-md-6">
+                    <label for="contactName" class="form-label">Your Name</label>
+                    <input type="text" class="form-control" id="contactName" placeholder="Recruiter / Hiring Manager" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="contactSubject" class="form-label">Subject</label>
+                    <input type="text" class="form-control" id="contactSubject" placeholder="Data Analyst Opportunity" required>
+                  </div>
+                  <div class="col-12">
+                    <label for="contactMessage" class="form-label">Message</label>
+                    <textarea class="form-control" id="contactMessage" rows="5" placeholder="Hi Pavan, we would like to discuss a role or project..." required></textarea>
+                  </div>
+                  <div class="col-12 d-flex flex-wrap gap-2 pt-2">
+                    <button type="submit" class="btn-kinetic btn-kinetic-primary">
+                      <i class="bi bi-send"></i>
+                      <span>Send via Gmail</span>
+                    </button>
+                    <button type="button" id="openEmailAppBtn" class="btn-kinetic btn-kinetic-secondary">
+                      <i class="bi bi-envelope"></i>
+                      <span>Open Email App</span>
+                    </button>
+                    <button type="button" id="copyEmailBtn" class="btn-kinetic btn-kinetic-ghost" data-copy="pavanpandiyan2002@gmail.com">
+                      <i class="bi bi-copy"></i>
+                      <span>Copy Email Address</span>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
 
         </div>
 
@@ -561,16 +926,33 @@
 
   </main>
 
+  <!-- Certificate Modals -->
   <div class="modal fade certificate-modal" id="dataAnalystCertificateModal" tabindex="-1" aria-labelledby="dataAnalystCertificateModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-xl modal-dialog-centered">
       <div class="modal-content">
         <div class="modal-header">
-          <h5 class="modal-title" id="dataAnalystCertificateModalLabel">Advanced Data Analytics Certificate</h5>
+          <h5 class="modal-title" id="dataAnalystCertificateModalLabel">Advanced Data Analytics Certificate &mdash; Accord Info Matrix</h5>
           <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
         </div>
         <div class="modal-body">
           <object data="certificates/Data Analyst Certificate.pdf#toolbar=0&navpanes=0&scrollbar=0&view=Fit" type="application/pdf">
-            <a href="certificates/Data Analyst Certificate.pdf">View Data Analyst Certificate</a>
+            <a href="certificates/Data Analyst Certificate.pdf" target="_blank" rel="noopener noreferrer">View Data Analyst Certificate</a>
+          </object>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade certificate-modal" id="internshipCertificateModal" tabindex="-1" aria-labelledby="internshipCertificateModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="internshipCertificateModalLabel">Internship Certificate &mdash; Brown Button Technologies</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <object data="certificates/Brown Button Internship Certificate.pdf#toolbar=0&navpanes=0&scrollbar=0&view=Fit" type="application/pdf">
+            <a href="certificates/Brown Button Internship Certificate.pdf" target="_blank" rel="noopener noreferrer">View Internship Certificate</a>
           </object>
         </div>
       </div>
@@ -581,12 +963,12 @@
     <div class="modal-dialog modal-xl modal-dialog-centered">
       <div class="modal-content">
         <div class="modal-header">
-          <h5 class="modal-title" id="webDesignCertificateModalLabel">Web Design Certificate</h5>
+          <h5 class="modal-title" id="webDesignCertificateModalLabel">Web Design Certificate &mdash; Mets Computer Education</h5>
           <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
         </div>
         <div class="modal-body">
           <object data="certificates/pavan web design certificate.pdf#toolbar=0&navpanes=0&scrollbar=0&view=Fit" type="application/pdf">
-            <a href="certificates/pavan web design certificate.pdf">View Web Design Certificate</a>
+            <a href="certificates/pavan web design certificate.pdf" target="_blank" rel="noopener noreferrer">View Web Design Certificate</a>
           </object>
         </div>
       </div>
@@ -597,44 +979,51 @@
     <div class="modal-dialog modal-xl modal-dialog-centered">
       <div class="modal-content">
         <div class="modal-header">
-          <h5 class="modal-title" id="graphicsDesignCertificateModalLabel">Graphics Design Certificate</h5>
+          <h5 class="modal-title" id="graphicsDesignCertificateModalLabel">Graphics Design Certificate &mdash; St. Joseph's College</h5>
           <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
         </div>
         <div class="modal-body">
           <object data="certificates/Pavan Graphics Design.pdf#toolbar=0&navpanes=0&scrollbar=0&view=Fit" type="application/pdf">
-            <a href="certificates/Pavan Graphics Design.pdf">View Graphics Design Certificate</a>
+            <a href="certificates/Pavan Graphics Design.pdf" target="_blank" rel="noopener noreferrer">View Graphics Design Certificate</a>
           </object>
         </div>
       </div>
     </div>
   </div>
 
-  <footer id="footer" class="footer position-relative light-background">
+  <!-- Live Toast Notification -->
+  <div id="liveToast" class="live-toast" role="status" aria-live="polite">
+    <i class="bi bi-check2-circle"></i>
+    <span id="liveToastText">Copied to clipboard</span>
+  </div>
+
+  <footer id="footer" class="footer position-relative">
     <div class="container">
       <h3 class="sitename">Pavan P</h3>
-      <p>Data Analyst and Front-End Developer focused on useful insights, clean reports, and practical web solutions.</p>
+      <p>Certified Data Analytics professional &amp; Front-End Developer building impactful digital solutions and data-driven insights.</p>
       <div class="social-links d-flex justify-content-center">
-        <a href="https://www.instagram.com/j_p__pavan/"><i class="bi bi-instagram"></i></a>
-              <a href="https://www.linkedin.com/in/pavan-p-49509325a"><i class="bi bi-linkedin"></i></a>
-              <a href="https://github.com/PavanPandiyan"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/pavan-p-05a657276" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="https://github.com/PavanPandiyan" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="https://www.instagram.com/j_p__pavan/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="mailto:pavanpandiyan2002@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
       </div>
       <div class="container">
         <div class="copyright">
-          <span>Copyright</span> <strong class="px-1 sitename">Pavan Pandiyan</strong> <span>All Rights Reserved</span>
+          <span>Copyright</span> <strong class="px-1 sitename">Pavan P</strong> <span>&bull; All Rights Reserved</span>
         </div>
       </div>
     </div>
   </footer>
 
   <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll to top"><i class="bi bi-arrow-up-short"></i></a>
 
   <!-- Preloader -->
-  <div id="preloader">
+  <div id="preloader" aria-hidden="true">
     <div class="preloader-inner">
       <div class="preloader-logo">
         <span>P</span><span>a</span><span>v</span><span>a</span><span>n</span>
-        <span class="preloader-dot">•</span>
+        <span class="preloader-dot">&bull;</span>
         <span>P</span>
       </div>
       <div class="preloader-line"></div>
@@ -644,7 +1033,6 @@
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/typed.js/typed.umd.js"></script>
   <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
